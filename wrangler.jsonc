@@ -1,7 +1,10 @@
 {
   "name": "random-hero-deck",
   "compatibility_date": "2026-12-17",
+  "main": "worker.js",
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": true
   }
 }
